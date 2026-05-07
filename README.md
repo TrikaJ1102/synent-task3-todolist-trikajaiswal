@@ -28,11 +28,13 @@ python main.py
 
 ## Project Structure
 
+```plaintext
 Task3_TodoList/
 │
 ├── main.py
 ├── README.md
 └── screenshots/
+```
 
 ## Output
 
